@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="535" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f2834a0f-a29a-4c3b-ad03-ab8cd23fbe5f">
+	<property name="ireport.zoom" value="2.5937424601000028"/>
+	<property name="ireport.x" value="894"/>
+	<property name="ireport.y" value="361"/>
+	<style name="Title" forecolor="#FFFFFF" fontName="Times New Roman" fontSize="50" isBold="false" pdfFontName="Times-Bold"/>
+	<style name="SubTitle" forecolor="#CCCCCC" fontName="Times New Roman" fontSize="18" isBold="false" pdfFontName="Times-Roman"/>
+	<style name="Column header" forecolor="#666666" fontName="Times New Roman" fontSize="14" isBold="true" pdfFontName="Times-Roman"/>
+	<style name="Detail" mode="Transparent" fontName="Times New Roman" pdfFontName="Times-Roman"/>
+	<style name="Row" mode="Transparent" fontName="Times New Roman" pdfFontName="Times-Roman">
+		<conditionalStyle>
+			<conditionExpression><![CDATA[$V{REPORT_COUNT}%2 == 0]]></conditionExpression>
+			<style mode="Opaque" backcolor="#F0EFEF"/>
+		</conditionalStyle>
+	</style>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+     odontologo.`ID` AS odontologo_ID,
+     odontologo.`ID` AS odontologo_ID,
+     odontologo.`APELLIDO` AS odontologo_APELLIDO,
+     odontologo.`APELLIDO` AS odontologo_APELLIDO,
+     odontologo.`DIRECCION` AS odontologo_DIRECCION,
+     odontologo.`DIRECCION` AS odontologo_DIRECCION,
+     odontologo.`DUI` AS odontologo_DUI,
+     odontologo.`DUI` AS odontologo_DUI,
+     odontologo.`ESPECIALIDAD` AS odontologo_ESPECIALIDAD,
+     odontologo.`ESPECIALIDAD` AS odontologo_ESPECIALIDAD,
+     odontologo.`NOMBRE` AS odontologo_NOMBRE,
+     odontologo.`FECHA_NAC` AS odontologo_FECHA_NAC,
+     odontologo.`TELEFONO` AS odontologo_TELEFONO,
+     odontologo.`NOMBRE` AS odontologo_NOMBRE,
+     odontologo.`TELEFONO` AS odontologo_TELEFONO,
+     odontologo.`HORARIO_ID_HORARIO` AS odontologo_HORARIO_ID_HORARIO,
+     odontologo.`USUARIO_ID_USUARIO` AS odontologo_USUARIO_ID_USUARIO
+FROM
+     `odontologo` odontologo]]>
+	</queryString>
+	<field name="odontologo_ID" class="java.lang.Integer"/>
+	<field name="odontologo_APELLIDO" class="java.lang.String"/>
+	<field name="odontologo_DIRECCION" class="java.lang.String"/>
+	<field name="odontologo_DUI" class="java.lang.String"/>
+	<field name="odontologo_ESPECIALIDAD" class="java.lang.String"/>
+	<field name="odontologo_NOMBRE" class="java.lang.String"/>
+	<field name="odontologo_FECHA_NAC" class="java.sql.Date"/>
+	<field name="odontologo_TELEFONO" class="java.lang.String"/>
+	<field name="odontologo_HORARIO_ID_HORARIO" class="java.lang.Integer"/>
+	<field name="odontologo_USUARIO_ID_USUARIO" class="java.lang.Integer"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="143" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="0" y="0" width="555" height="100" backcolor="#000000" uuid="e0d1ee8c-cda3-4dbc-94fe-b9a7ee95cddf"/>
+			</frame>
+			<frame>
+				<reportElement mode="Opaque" x="0" y="100" width="555" height="32" forecolor="#000000" backcolor="#003399" uuid="2d31935d-e850-41e4-a810-0415d60d2a74"/>
+				<textField pattern="EEEEE dd MMMMM yyyy">
+					<reportElement x="307" y="12" width="144" height="20" forecolor="#FFFFFF" uuid="8acfc69a-c08c-4fe1-9c26-e43de9ba2d0f"/>
+					<textElement textAlignment="Right">
+						<font size="12"/>
+					</textElement>
+					<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+				</textField>
+			</frame>
+			<image>
+				<reportElement x="0" y="0" width="289" height="132" uuid="ba16c735-dd8d-4320-bd71-e404e25b9342"/>
+				<imageExpression><![CDATA["C:\\Users\\mungu\\Downloads\\SIGECIdemo2.0\\SIGECIdemo2.0\\web\\Reportes\\cherry.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="27" splitType="Stretch">
+			<rectangle radius="10">
+				<reportElement x="-14" y="6" width="582" height="20" forecolor="#000000" backcolor="#CC0066" uuid="a0013047-c95a-4d57-a05d-a28f44162366"/>
+			</rectangle>
+			<staticText>
+				<reportElement style="Column header" x="1" y="7" width="31" height="18" forecolor="#000000" uuid="1c00a9be-8073-4cd1-8b7e-3ac2299ddbd8"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="33" y="7" width="77" height="18" forecolor="#000000" uuid="0abe7d25-56d9-4dd0-9c2a-3bc7ed6d8497"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Apellido]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="111" y="7" width="54" height="18" forecolor="#000000" uuid="8657a91c-4cf6-4d19-b133-ee159d86c7ed"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Direccion]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="166" y="7" width="54" height="18" forecolor="#000000" uuid="cae6942f-ef50-4f60-9f6f-a5c91a6f5115"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[DUI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="221" y="7" width="54" height="18" forecolor="#000000" uuid="9d6f53b5-f843-4d60-a0d0-efdf87e73038"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Especialidad]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="276" y="7" width="54" height="18" forecolor="#000000" uuid="0fe61588-7eb4-4a2a-8302-81cee2527aa6"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Fecha de Naciemineto]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="331" y="7" width="54" height="18" forecolor="#000000" uuid="4dd6e025-bebe-4f0c-a04b-0922ad252a1e"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Nombre]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="386" y="7" width="54" height="18" forecolor="#000000" uuid="0cd77a1d-fe60-4876-ba7c-7bb62db30944"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Telefono]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="441" y="7" width="54" height="18" forecolor="#000000" uuid="3e3485c7-1f85-4bbb-b449-c4ceda8fe34a"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Horario]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="498" y="7" width="55" height="18" forecolor="#000000" uuid="a6d298f3-5caf-4887-817e-3cf3b27af753"/>
+				<textElement>
+					<font isBold="false"/>
+				</textElement>
+				<text><![CDATA[Usuario]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="27" splitType="Stretch">
+			<line>
+				<reportElement x="567" y="-7" width="1" height="25" uuid="cb8ca7bf-cd86-49b6-8856-ee610d014644"/>
+			</line>
+			<line>
+				<reportElement x="-13" y="-7" width="1" height="25" uuid="ff6af0da-eb67-4e65-be37-55322e395033"/>
+			</line>
+			<frame>
+				<reportElement style="Row" mode="Opaque" x="3" y="0" width="554" height="18" uuid="e48c5472-712e-42b8-9673-1c657a46b686"/>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="0" y="0" width="28" height="18" uuid="317d47b3-dce4-4dea-9f5b-e4c765236340"/>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_ID}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="29" y="0" width="80" height="18" uuid="7471c65e-e988-4f17-887b-695855fdff00"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_APELLIDO}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="108" y="0" width="55" height="18" uuid="514bf5ed-0938-4989-a2f7-4ca3d74a143e"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_DIRECCION}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="163" y="0" width="55" height="18" uuid="40fafeb5-be73-4fcf-907c-8b6c685d714e"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_DUI}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="218" y="0" width="55" height="18" uuid="13d5789e-2110-4974-9955-8b135d79a745"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_ESPECIALIDAD}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="272" y="0" width="55" height="18" uuid="ab168dd0-1e66-4272-9e66-d79e20342dc5"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_NOMBRE}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="328" y="0" width="55" height="18" uuid="17364581-6a27-44cf-b3fa-e5251b4afc2a"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_FECHA_NAC}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="383" y="0" width="55" height="18" uuid="ce428fd8-661d-4b3d-9bb7-7a6e9100974e"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_TELEFONO}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="438" y="0" width="55" height="18" uuid="f266e0a9-9c33-43f4-999f-a6fc5731bc65"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_HORARIO_ID_HORARIO}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Detail" positionType="Float" x="495" y="0" width="55" height="18" uuid="085a4138-e2be-4a7e-a1fb-155b79630de0"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+					</box>
+					<textElement>
+						<font size="14"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{odontologo_USUARIO_ID_USUARIO}]]></textFieldExpression>
+				</textField>
+			</frame>
+			<line>
+				<reportElement x="-13" y="18" width="581" height="1" uuid="b3401e05-e1b7-4912-92da-1de1619b4c4e"/>
+			</line>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="28" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="108" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="0" y="1" width="555" height="24" forecolor="#D0B48E" backcolor="#000000" uuid="0e7eab29-1597-4274-a543-1ff684ec023f"/>
+				<textField evaluationTime="Report">
+					<reportElement style="Column header" x="513" y="0" width="40" height="20" forecolor="#FFFFFF" uuid="bc418f76-c9c6-46bf-97f4-7d42f48a882c"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Column header" x="433" y="0" width="80" height="20" forecolor="#FFFFFF" uuid="7055d8bd-e2d0-45bf-accc-92a03e0ed734"/>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+				</textField>
+				<textField pattern="EEEEE dd MMMMM yyyy">
+					<reportElement style="Column header" x="2" y="1" width="197" height="20" forecolor="#FFFFFF" uuid="6c6a5dcb-bd1e-4e8e-bdf8-dd20fa1c5782"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>
